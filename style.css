@@ -116,3 +116,5 @@ body[data-view=play] main{padding:70px 14px 96px!important}.thead{margin-bottom:
 fieldset .say{position:sticky;bottom:12px;z-index:7;box-shadow:0 6px 20px #14163444}
 
 @media(max-width:640px){.stack,.stack tbody,.stack tr,.stack td{display:block;width:auto!important}.stack tr:first-child:has(th){display:none}.stack tr{background:var(--band);border-radius:6px;padding:11px 14px;margin-bottom:10px}.stack tr td{background:none!important;border:0;padding:2px 0}.stack td:first-child{font-size:18.5px}.stack td:empty{display:none}.stack td[data-l]:before{content:attr(data-l);display:block;font:15px/1.2 BC;color:var(--sec);margin-top:5px}table.c6 td,table.c6 th,.tw table:not(.stack) td,.tw table:not(.stack) th{padding:7px 6px;font-size:15px}td:first-child{min-width:0}}
+
+.lead{font-size:23px;line-height:1.45}.steps li{margin-bottom:10px;padding-left:4px}.s-campaign{padding-bottom:30px}.s-campaign+.hello{margin-bottom:20px}@media(max-width:640px){.lead{font-size:20px}}
